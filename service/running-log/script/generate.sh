@@ -2,8 +2,10 @@
 # 服务运行日志聚合脚本 — 从 VPS journalctl 提取核心事件生成周报
 # 用法: bash generate.sh [开始日期] [结束日期]  （默认最近 7 天，日期格式 YYYY-MM-DD）
 set -u
-HOST="${TRACKER_HOST:-root@107.172.90.184}"
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
+# 连接信息从项目根 .env 读（脚本位于 service/running-log/script/，上溯三级到项目根）
+set -a; . "$SCRIPT_DIR/../../../.env"; set +a
+HOST="${TRACKER_HOST:?缺少 TRACKER_HOST，请检查项目根 .env}"
 LOG_DIR="$SCRIPT_DIR/../log"
 mkdir -p "$LOG_DIR"
 NOW_SH=$(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M')

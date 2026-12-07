@@ -2,7 +2,7 @@
 
 > 在 VPS 部署跟单执行器（一期 **dry-run**：不签名、不发真实单）。
 > 基础部署见 [`../deploy-commands.md`](../deploy-commands.md)；系统/流程见 [`../copy/hype.md`](../copy/hype.md)、[`../copy/core-flow.md`](../copy/core-flow.md)；切实盘缺口见 [`../copy/hype-go-live.md`](../copy/hype-go-live.md)。
-> VPS：`root@107.172.90.184`，代码 `/root/service/`（= 本地 `service/`）。
+> VPS 连接信息见项目根 `.env`（`TRACKER_HOST`），代码 `/root/service/`（= 本地 `service/`）。
 
 ---
 

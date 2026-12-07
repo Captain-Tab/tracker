@@ -1,6 +1,11 @@
 .PHONY: sync sync-config pull pull-logs deploy app-apply app-status status logs-watch logs-discovery logs-hype-watch logs-hype-discovery restart-watch restart-hype-watch
 
-HOST := root@107.172.90.184
+# 连接信息集中管理：从项目根 .env 读
+-include ../.env
+ifndef TRACKER_HOST
+$(error 项目根 .env 缺少 TRACKER_HOST，请检查配置)
+endif
+HOST := $(TRACKER_HOST)
 REMOTE_DIR := /root/service
 SERVICE_DIR := ../service
 

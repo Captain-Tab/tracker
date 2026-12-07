@@ -3,7 +3,10 @@
 # 用法: bash setup/deploy-copy.sh [sync|restart|status|logs|log-jsonl]
 set -e
 
-HOST="root@107.172.90.184"
+# 连接信息从项目根 .env 读（与 Makefile 同源）
+SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
+set -a; . "$SCRIPT_DIR/../.env"; set +a
+HOST="$TRACKER_HOST"
 REMOTE_DIR="/root/service"
 
 _ssh() { ssh "$HOST" "$@"; }
