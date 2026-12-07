@@ -34,5 +34,9 @@ service/HYPE-copy/log/
 service/sodex-watch/log/
 service/HYPE-watch/log/
 
+# Claude Code 本地配置（个人权限/偏好，不入库）
+.claude/settings.json
+.claude/settings.local.json
+
 # 系统
 .DS_Store
