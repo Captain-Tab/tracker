@@ -5,7 +5,7 @@ set -u
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 # 连接信息从项目根 .env 读（脚本位于 service/running-log/script/，上溯三级到项目根）
 set -a; . "$SCRIPT_DIR/../../../.env"; set +a
-HOST="${TRACKER_HOST:?缺少 TRACKER_HOST，请检查项目根 .env}"
+HOST="${TRADING_HUB_HOST:?缺少 TRADING_HUB_HOST，请检查项目根 .env}"
 LOG_DIR="$SCRIPT_DIR/../log"
 mkdir -p "$LOG_DIR"
 NOW_SH=$(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M')

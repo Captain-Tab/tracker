@@ -6,7 +6,7 @@ set -e
 # 连接信息从项目根 .env 读（与 Makefile 同源）
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 set -a; . "$SCRIPT_DIR/../.env"; set +a
-HOST="$TRACKER_HOST"
+HOST="$TRADING_HUB_HOST"
 REMOTE_DIR="/root/service"
 
 _ssh() { ssh "$HOST" "$@"; }

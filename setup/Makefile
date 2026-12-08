@@ -2,10 +2,10 @@
 
 # 连接信息集中管理：从项目根 .env 读
 -include ../.env
-ifndef TRACKER_HOST
-$(error 项目根 .env 缺少 TRACKER_HOST，请检查配置)
+ifndef TRADING_HUB_HOST
+$(error 项目根 .env 缺少 TRADING_HUB_HOST，请检查配置)
 endif
-HOST := $(TRACKER_HOST)
+HOST := $(TRADING_HUB_HOST)
 REMOTE_DIR := /root/service
 SERVICE_DIR := ../service
 

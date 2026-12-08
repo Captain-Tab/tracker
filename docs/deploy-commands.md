@@ -1,6 +1,6 @@
 # VPS 部署命令
 
-> VPS 连接信息集中在项目根 `.env`（`TRACKER_HOST`）；代码路径 `/root/service/`（= 本地 `service/`）
+> VPS 连接信息集中在项目根 `.env`（`TRADING_HUB_HOST`）；代码路径 `/root/service/`（= 本地 `service/`）
 > 四个服务（sodex/HYPE × watch+discovery）：`{sodex,HYPE}-watch.service`（长驻监听）+ `{sodex,HYPE}-discovery.timer`/`.service`（周期发现），由 `service/app/` 编排层经 systemd 集中管理。下方命令以 sodex 为例，HYPE 把单元名 `sodex-` 换成 `HYPE-` 同理。两 discovery 默认错峰（9 点 / 10 点）。
 
 ## 本地快捷命令（项目 `setup/` 目录下执行）
@@ -22,7 +22,7 @@ make restart-watch   # 重启监听服务
 ## VPS 直连
 
 ```bash
-ssh root@<VPS>            # 地址见项目根 .env（TRACKER_HOST）
+ssh root@<VPS>            # 地址见项目根 .env（TRADING_HUB_HOST）
 cd /root/service          # 所有 node app/... 命令在此目录执行
 ```
 
