@@ -43,3 +43,6 @@ service/HYPE-watch/log/
 
 # 系统
 .DS_Store
+
+# Docs下面的log目录
+/docs/log
