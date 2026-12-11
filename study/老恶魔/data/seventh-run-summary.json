@@ -1,0 +1,33 @@
+{
+  "source": "seventh-run-trades.json",
+  "source_git_blob_sha": "5c59a1cd91a27c87a8b99da0823150c1aedcfa3c",
+  "hold_duration_basis": "close_ts minus open_ts; includes archive-estimated timestamps",
+  "trade_count": 15,
+  "execution_leg_count": 41,
+  "account_snapshot_count": 5,
+  "wins": 14,
+  "losses": 1,
+  "sample_realized_pnl_usd": 19075400.0,
+  "by_side": {
+    "long": {
+      "count": 4,
+      "realized_pnl_usd": 493000.0
+    },
+    "short": {
+      "count": 11,
+      "realized_pnl_usd": 18582400.0
+    }
+  },
+  "hold_at_least_three_days": {
+    "count": 7,
+    "realized_pnl_usd": 15543000.0
+  },
+  "top_two": {
+    "trade_ids": [
+      3,
+      4
+    ],
+    "realized_pnl_usd": 9430000.0
+  },
+  "sample_pnl_without_top_two_usd": 9645400.0
+}
